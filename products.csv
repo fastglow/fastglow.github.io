@@ -1,6 +1,6 @@
-id,name,category,price,description,image,stock
-fg-001,Skin Lightning Essence,Skincare,149,A gentle daily brightening essential.,assets/essence.jpg,20
-fg-002,Skin Lightning Serum,Skincare,229,A targeted serum for your daily glow routine.,assets/serum.jpg,15
-fg-003,Face and Body Cream,Body care,179,An everyday face and body-care favourite.,assets/body%20cream_.jpg,12
-fg-004,Skin Lightning Oil,Cosmetics,99,A brightening oil for daily skin care.,assets/oil.jpg,25
-fg-005,Glow Essentials Set,Sets,349,A curated set of FastGlow beauty essentials.,assets/skinton.jpg,8
+id,name,category,price,description,image,stock,on_sale,sale_price
+fg-001,Skin Lightning Essence,Skincare,149,A gentle daily brightening essential.,assets/essence.jpg,20,false,0
+fg-002,Skin Lightning Serum,Skincare,229,A targeted serum for your daily glow routine.,assets/serum.jpg,15,false,0
+fg-003,Face and Body Cream,Body care,179,An everyday face and body-care favourite.,assets/body%20cream_.jpg,12,false,0
+fg-004,Skin Lightning Oil,Cosmetics,99,A brightening oil for daily skin care.,assets/oil.jpg,25,false,0
+fg-005,Glow Essentials Set,Sets,349,A curated set of FastGlow beauty essentials.,assets/skinton.jpg,8,false,0
