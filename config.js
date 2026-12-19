@@ -1,1 +1,1 @@
-window.FASTGLOW_CONFIG={storeName:"FastGlow Cosmetics",currency:"ZAR",locale:"en-ZA",whatsappNumber:"27616100885",email:"",paymentUrl:"",googleSheetCsvUrl:""};
+window.FASTGLOW_CONFIG={storeName:"FastGlow Cosmetics",currency:"ZAR",locale:"en-ZA",whatsappNumber:"27616100885",email:"",paymentUrl:"",googleSheetCsvUrl:"https://docs.google.com/spreadsheets/d/e/2PACX-1vSkK-10ZPS6RfNAQ5uixaDCOat2ZeqYNvoVtW8-jdUroUZP-plYH-OGbeY5dm4FBCOWB35eUQobG4O_/pub?output=csv"};
