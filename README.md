@@ -11,7 +11,7 @@ Edit config.js. Set whatsappNumber to the store number in international digits-o
 ## Product catalogue
 The included products.csv is demonstration content only. Replace names, descriptions, images, ZAR prices and stock with verified FastGlow catalogue data. Required columns: id,name,category,price,description,image,stock.
 
-To connect Google Sheets: create a sheet with those exact columns in row 1; add one product per row with unique IDs and public HTTPS image URLs; choose File > Share > Publish to web; select the product tab and CSV format; publish; copy the published CSV URL into config.js. The storefront fetches the published feed on page load. Edit rows to update products, add rows to add products, and remove rows to remove products. Do not publish customer information.
+The storefront is connected to FastGlow's published Google Sheets product feed. Edit the published `products` tab to update products, add rows to add products, and remove rows to remove products; changes are loaded on each page visit. Keep the exact columns in row 1 (`id,name,category,price,description,image,stock`), use unique IDs and public HTTPS image URLs, and do not publish customer information. To connect a different sheet, publish its product tab as CSV and set the published CSV URL in `config.js`.
 
 ## WhatsApp and payments
 Checkout opens a prefilled WhatsApp enquiry with customer name, contact details, products, quantities, individual line totals and subtotal. It does not confirm stock or create a confirmed order. The WhatsApp number must be configured. Payment options remain unavailable until a hosted payment URL is supplied. Secure automated payment verification requires a backend and provider webhooks.
